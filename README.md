@@ -1,0 +1,1 @@
+n Image2Reverb, the images lack positional information for the microphone and speaker. I developed a program that estimates the distance between the microphone and speaker based on the known Room Impulse Response (RIR) of each room, and also calculates the direct sound arrival time in seconds.
